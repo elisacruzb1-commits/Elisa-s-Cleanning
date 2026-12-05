@@ -8,12 +8,12 @@
   <title>Elisa's Cleaning | Limpieza residencial y comercial</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Allura&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
   <style>
     :root{--pink:#f20a87;--pink-dark:#cb006b;--pink-soft:#fff0f7;--ink:#111014;--muted:#6d6870;--white:#fff;--line:#eee8ed;--shadow:0 18px 55px rgba(34,12,25,.09);--radius:24px}
     *{box-sizing:border-box}
     html{scroll-behavior:smooth;scroll-padding-top:100px}
-    body{margin:0;background:#fff;color:var(--ink);font-family:"DM Sans",Arial,sans-serif;line-height:1.55}
+    body{margin:0;background:#fff;color:var(--ink);font-family:"Manrope",Arial,sans-serif;line-height:1.55}
     a{color:inherit;text-decoration:none}
     button,input,select,textarea{font:inherit}
     button,a{ -webkit-tap-highlight-color:transparent}
@@ -30,7 +30,7 @@
     .brand{display:flex;align-items:center;gap:10px;min-width:230px}
     .brand-mark{width:54px;height:54px;flex:none}
     .brand-copy{display:flex;flex-direction:column;line-height:1}
-    .brand-name{font:42px/ .9 "Allura",cursive;color:var(--pink);white-space:nowrap}
+    .brand-name{font:italic 600 29px/1 "Playfair Display",Georgia,serif;color:var(--pink);white-space:nowrap;letter-spacing:-.55px}
     .brand-sub{font-size:10px;font-weight:800;letter-spacing:1.55px;text-transform:uppercase;margin:7px 0 0 2px}
     .nav-links{display:flex;align-items:center;gap:27px;font-size:14px;font-weight:700}
     .nav-links a{transition:color .2s}
@@ -123,17 +123,19 @@
     .footer-contact{display:grid;gap:12px;font-size:13px;color:#ded7dc}
     .footer-contact a{display:flex;gap:10px;align-items:center}
     .footer-contact svg{color:#ff5cae;flex:none}
+    .footer-contact svg.wa-icon{color:var(--ink)!important;background:var(--pink);border-radius:50%;padding:2px}
     .copyright{border-top:1px solid #342c33;padding-top:19px;display:flex;justify-content:space-between;gap:15px;color:#938891;font-size:11px}
     .copyright strong{color:#ff83bd}
-    .whatsapp-float{position:fixed;z-index:40;right:20px;bottom:20px;width:62px;height:62px;border-radius:50%;background:#20c66b;color:#fff;display:grid;place-items:center;box-shadow:0 12px 32px #0b7e414d;border:3px solid #fff;transition:transform .2s}
+    .whatsapp-float{position:fixed;z-index:40;right:20px;bottom:20px;width:62px;height:62px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;box-shadow:0 12px 32px #f20a8740;border:2px solid var(--pink);transition:transform .2s}
     .whatsapp-float:hover{transform:scale(1.07)}
-    .whatsapp-float svg{width:30px;height:30px}
+    .whatsapp-float svg{width:30px;height:30px;fill:var(--ink)}
+    .wa-icon{color:var(--ink)!important}
     .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-    @media(max-width:980px){.nav-links{gap:16px}.brand{min-width:205px}.brand-name{font-size:37px}.hero-grid{gap:20px}.hero-visual{min-height:420px}.service-grid{grid-template-columns:repeat(2,1fr)}.booking-grid{gap:28px}}
+    @media(max-width:980px){.nav-links{gap:16px}.brand{min-width:205px}.brand-name{font-size:27px}.hero-grid{gap:20px}.hero-visual{min-height:420px}.service-grid{grid-template-columns:repeat(2,1fr)}.booking-grid{gap:28px}}
     @media(max-width:760px){
       html{scroll-padding-top:76px}.container{width:min(100% - 30px,560px)}
       .topbar-inner{justify-content:center;min-height:38px}.toplinks{justify-content:center;gap:12px}.toplink{font-size:11px}.toplink.email-top{display:none}.top-note{display:none}
-      .nav-wrap{height:73px}.brand{min-width:0;gap:7px}.brand-mark{width:43px;height:43px}.brand-name{font-size:34px}.brand-sub{font-size:8px;letter-spacing:1px;margin-top:5px}
+      .nav-wrap{height:73px}.brand{min-width:0;gap:7px}.brand-mark{width:43px;height:43px}.brand-name{font-size:24px}.brand-sub{font-size:8px;letter-spacing:1px;margin-top:5px}
       .menu-toggle{display:flex}.nav-cta{display:none}
       .nav-links{display:none;position:absolute;left:0;right:0;top:73px;background:#fff;padding:18px 22px 24px;border-bottom:1px solid var(--line);box-shadow:0 20px 30px #190d1714;flex-direction:column;align-items:stretch;gap:0}
       .nav-links.open{display:flex}.nav-links a{padding:13px 4px;border-bottom:1px solid #f3edf1}.nav-links a:last-child{border:0}
@@ -146,7 +148,7 @@
       .contact-inner{display:block}.contact-inner h2{font-size:23px}.contact-options{margin-top:18px;display:grid;grid-template-columns:1fr}.contact-pill{border-radius:14px}
       .footer-main{grid-template-columns:1fr 1fr;gap:28px 18px}.footer-brand{grid-column:1/-1}.copyright{flex-direction:column;gap:6px}.whatsapp-float{width:56px;height:56px;right:14px;bottom:14px}
     }
-    @media(max-width:390px){.container{width:calc(100% - 24px)}h1{font-size:40px}.service-grid{grid-template-columns:1fr}.service-image{height:160px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero-actions{flex-direction:column}.hero-visual{min-height:320px}.brand-name{font-size:30px}}
+    @media(max-width:390px){.container{width:calc(100% - 24px)}h1{font-size:40px}.service-grid{grid-template-columns:1fr}.service-image{height:160px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero-actions{flex-direction:column}.hero-visual{min-height:320px}.brand-name{font-size:22px}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
   </style>
 </head>
@@ -253,7 +255,7 @@
               <div class="field"><label for="area">Ciudad o código postal</label><input id="area" name="area" autocomplete="postal-code" placeholder="¿Dónde necesitas el servicio?"></div>
               <div class="field full"><label for="details">Detalles adicionales</label><textarea id="details" name="details" placeholder="Cuéntanos sobre el espacio o lo que necesitas..."></textarea></div>
             </div>
-            <button class="btn form-submit" type="submit"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l5.9-1.5a11.8 11.8 0 0 0 5.6 1.4h.1A11.8 11.8 0 0 0 20.5 3.5ZM12 21.4a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21.4Zm5.4-7.3c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.9-.8-1.5-1.7-1.7-2-.2-.3 0-.4.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.6-.9-2.1-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.6s1.2 3 1.3 3.2c.2.2 2.3 3.5 5.5 4.8.8.3 1.4.5 1.9.6.8.3 1.5.2 2.1.1.7-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/></svg> Enviar solicitud por WhatsApp</button>
+            <button class="btn form-submit" type="submit"><svg class="wa-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l5.9-1.5a11.8 11.8 0 0 0 5.6 1.4h.1A11.8 11.8 0 0 0 20.5 3.5ZM12 21.4a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21.4Zm5.4-7.3c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.9-.8-1.5-1.7-1.7-2-.2-.3 0-.4.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.6-.9-2.1-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.6s1.2 3 1.3 3.2c.2.2 2.3 3.5 5.5 4.8.8.3 1.4.5 1.9.6.8.3 1.5.2 2.1.1.7-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/></svg> Enviar solicitud por WhatsApp</button>
             <p class="form-privacy">No se realiza ningún pago en esta página. La solicitud se envía para coordinar disponibilidad y cotización.</p>
           </form>
         </div>
@@ -264,7 +266,7 @@
       <div class="container contact-inner">
         <div><h2>¿Lista para disfrutar de un espacio impecable?</h2><p>Contáctanos y conversemos sobre lo que necesitas.</p></div>
         <div class="contact-options">
-          <a class="contact-pill" href="https://wa.me/17862823541" target="_blank" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l5.9-1.5a11.8 11.8 0 0 0 5.6 1.4h.1A11.8 11.8 0 0 0 20.5 3.5ZM12 21.4a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21.4Z"/></svg> WhatsApp · Reservas</a>
+          <a class="contact-pill" href="https://wa.me/17862823541" target="_blank" rel="noopener"><svg class="wa-icon" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l5.9-1.5a11.8 11.8 0 0 0 5.6 1.4h.1A11.8 11.8 0 0 0 20.5 3.5ZM12 21.4a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21.4Z"/></svg> WhatsApp · Reservas</a>
           <a class="contact-pill" href="mailto:Kblandon827@gmail.com"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg> Correo electrónico</a>
         </div>
       </div>
@@ -280,7 +282,7 @@
         </div>
         <div><h3 class="footer-title">Explora</h3><div class="footer-links"><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#nosotros">Nosotros</a><a href="#reservas">Reservaciones</a></div></div>
         <div><h3 class="footer-title">Contáctanos</h3><div class="footer-contact">
-          <a href="https://wa.me/17862823541" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l5.9-1.5a11.8 11.8 0 0 0 5.6 1.4h.1A11.8 11.8 0 0 0 20.5 3.5Z"/></svg> WhatsApp: +1 786 282 3541</a>
+          <a href="https://wa.me/17862823541" target="_blank" rel="noopener"><svg class="wa-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l5.9-1.5a11.8 11.8 0 0 0 5.6 1.4h.1A11.8 11.8 0 0 0 20.5 3.5Z"/></svg> WhatsApp: +1 786 282 3541</a>
           <a href="tel:+17868639770">+786-863-9770</a><a href="tel:+17869315001">+786-931-5001</a>
           <a href="mailto:Kblandon827@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Kblandon827@gmail.com</a>
         </div></div>
