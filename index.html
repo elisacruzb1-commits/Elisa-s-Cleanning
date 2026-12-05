@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f20a87">
+  <meta name="description" content="Elisa's Cleaning ofrece limpieza profesional residencial y comercial para casas, apartamentos, condominios y oficinas. Solicita tu servicio por WhatsApp.">
+  <title>Elisa's Cleaning | Limpieza residencial y comercial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Allura&display=swap" rel="stylesheet">
+  <style>
+    :root{--pink:#f20a87;--pink-dark:#cb006b;--pink-soft:#fff0f7;--ink:#111014;--muted:#6d6870;--white:#fff;--line:#eee8ed;--shadow:0 18px 55px rgba(34,12,25,.09);--radius:24px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:100px}
+    body{margin:0;background:#fff;color:var(--ink);font-family:"DM Sans",Arial,sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration:none}
+    button,input,select,textarea{font:inherit}
+    button,a{ -webkit-tap-highlight-color:transparent}
+    img{max-width:100%;display:block}
+    .container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{background:var(--ink);color:#fff;font-size:13px}
+    .topbar-inner{min-height:42px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .toplinks{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+    .toplink{display:inline-flex;align-items:center;gap:8px;color:#f7f4f6}
+    .toplink svg{color:var(--pink)}
+    .top-note{color:#f5c4dc;font-style:italic}
+    .site-header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(17,16,20,.06)}
+    .nav-wrap{height:88px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:10px;min-width:230px}
+    .brand-mark{width:54px;height:54px;flex:none}
+    .brand-copy{display:flex;flex-direction:column;line-height:1}
+    .brand-name{font:42px/ .9 "Allura",cursive;color:var(--pink);white-space:nowrap}
+    .brand-sub{font-size:10px;font-weight:800;letter-spacing:1.55px;text-transform:uppercase;margin:7px 0 0 2px}
+    .nav-links{display:flex;align-items:center;gap:27px;font-size:14px;font-weight:700}
+    .nav-links a{transition:color .2s}
+    .nav-links a:hover{color:var(--pink)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;background:var(--pink);color:#fff;padding:14px 22px;font-weight:800;box-shadow:0 9px 24px rgba(242,10,135,.2);transition:transform .2s,background .2s,box-shadow .2s;cursor:pointer}
+    .nav-cta:hover,.btn:hover{background:var(--pink-dark);transform:translateY(-2px);box-shadow:0 13px 28px rgba(242,10,135,.25)}
+    .btn-outline{background:#fff;border:1px solid #eadde5;color:var(--ink);box-shadow:none}
+    .btn-outline:hover{background:var(--pink-soft);color:var(--pink-dark);box-shadow:none}
+    .menu-toggle{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--ink);align-items:center;justify-content:center}
+    .hero{padding:42px 0 50px;overflow:hidden;background:radial-gradient(circle at 3% 15%,#ffe2f0 0,transparent 25%),linear-gradient(120deg,#fff 5%,#fff8fb 100%)}
+    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:34px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--pink-dark);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+    .eyebrow:before{content:"";width:26px;height:2px;background:var(--pink)}
+    h1{font-size:clamp(43px,5vw,66px);line-height:1.02;letter-spacing:-2.8px;margin:17px 0 18px;font-weight:800}
+    h1 em{font-family:"Playfair Display",serif;font-weight:700;color:var(--pink);letter-spacing:-1.8px}
+    .hero-copy{font-size:18px;color:#625b64;max-width:530px;margin:0 0 25px}
+    .hero-checks{display:flex;gap:12px 24px;flex-wrap:wrap;margin:24px 0 30px}
+    .check{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:700}
+    .check-icon{display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:var(--pink-soft);color:var(--pink);flex:none}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-note{font-size:12px;color:#837a83;margin-top:15px}
+    .hero-visual{position:relative;min-height:475px}
+    .hero-photo{position:absolute;inset:0 0 0 4%;width:96%;height:100%;object-fit:cover;border-radius:48% 48% 24px 24px/32% 32% 24px 24px;box-shadow:var(--shadow)}
+    .photo-wash{position:absolute;inset:0 0 0 4%;border-radius:48% 48% 24px 24px/32% 32% 24px 24px;background:linear-gradient(180deg,rgba(15,8,13,.02),rgba(15,8,13,.18))}
+    .round-stamp{position:absolute;right:-10px;top:35px;width:116px;height:116px;border:8px solid #fff;background:var(--pink);color:#fff;border-radius:50%;display:grid;place-items:center;text-align:center;font-size:12px;line-height:1.2;font-weight:800;letter-spacing:1px;transform:rotate(9deg);box-shadow:0 12px 30px #f20a8738}
+    .round-stamp strong{display:block;font-size:22px;font-family:"Playfair Display",serif}
+    .float-card{position:absolute;left:-10px;bottom:25px;background:#fff;padding:15px 18px;border-radius:18px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px;max-width:250px}
+    .float-icon{width:44px;height:44px;display:grid;place-items:center;background:var(--pink-soft);color:var(--pink);border-radius:14px;flex:none}
+    .float-card b{display:block;font-size:13px}
+    .float-card small{display:block;color:var(--muted);font-size:11px}
+    .section{padding:78px 0}
+    .section-soft{background:#fff8fb}
+    .section-head{text-align:center;max-width:690px;margin:0 auto 38px}
+    .section-head .eyebrow{justify-content:center}
+    h2{font-size:clamp(31px,4vw,45px);letter-spacing:-1.5px;line-height:1.1;margin:12px 0 13px}
+    h2 em{font-family:"Playfair Display",serif;color:var(--pink);font-weight:700}
+    .section-head p{margin:0;color:var(--muted);font-size:16px}
+    .service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+    .service-card{border:1px solid #f0e8ee;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 8px 26px rgba(27,13,22,.045);transition:transform .25s,box-shadow .25s}
+    .service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+    .service-image{height:165px;width:100%;object-fit:cover}
+    .service-body{padding:20px 18px 22px}
+    .service-symbol{width:42px;height:42px;border-radius:14px;background:var(--pink-soft);color:var(--pink);display:grid;place-items:center;margin-top:-41px;position:relative;border:4px solid #fff}
+    .service-body h3{font-size:18px;margin:13px 0 6px}
+    .service-body p{font-size:13px;color:var(--muted);margin:0 0 15px;min-height:40px}
+    .text-link{color:var(--pink-dark);font-size:13px;font-weight:800;display:inline-flex;align-items:center;gap:6px}
+    .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .benefit{padding:27px;border:1px solid var(--line);border-radius:22px;background:#fff}
+    .benefit-icon{width:50px;height:50px;border-radius:16px;background:var(--ink);color:#fff;display:grid;place-items:center;margin-bottom:18px}
+    .benefit-icon svg{color:var(--pink)}
+    .benefit h3{font-size:18px;margin:0 0 8px}
+    .benefit p{font-size:14px;color:var(--muted);margin:0}
+    .booking-section{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+    .booking-section:before{content:"";position:absolute;width:460px;height:460px;border-radius:50%;background:var(--pink);opacity:.13;filter:blur(3px);right:-150px;top:-190px}
+    .booking-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px;align-items:center;position:relative}
+    .booking-copy .eyebrow{color:#ff9aca}
+    .booking-copy h2{font-size:clamp(34px,4vw,48px)}
+    .booking-copy h2 em{color:#ff5cae}
+    .booking-copy p{color:#d4cbd2;max-width:430px}
+    .frequency-list{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:28px 0}
+    .frequency{display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px}
+    .frequency svg{color:#ff5cae}
+    .booking-card{background:#fff;color:var(--ink);border-radius:28px;padding:30px;box-shadow:0 28px 80px #0005}
+    .form-top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:21px}
+    .form-top h3{font-size:22px;margin:0}
+    .form-top span{font-size:11px;color:var(--pink-dark);font-weight:800;background:var(--pink-soft);padding:7px 11px;border-radius:999px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .field{display:flex;flex-direction:column;gap:6px}
+    .field.full{grid-column:1/-1}
+    .field label{font-size:12px;font-weight:800;color:#4d4650}
+    .field input,.field select,.field textarea{width:100%;border:1px solid #e8e1e6;border-radius:12px;padding:13px 14px;min-height:47px;background:#fff;color:var(--ink);outline:none;transition:border .2s,box-shadow .2s}
+    .field textarea{resize:vertical;min-height:88px}
+    .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--pink);box-shadow:0 0 0 3px #f20a871a}
+    .form-submit{width:100%;margin-top:17px;min-height:52px}
+    .form-privacy{font-size:11px;color:#817781;text-align:center;margin:11px 0 0}
+    .contact-strip{padding:38px 0;background:var(--pink-soft)}
+    .contact-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .contact-inner h2{font-size:26px;margin:0}
+    .contact-inner p{margin:5px 0 0;color:var(--muted);font-size:14px}
+    .contact-options{display:flex;gap:12px;flex-wrap:wrap}
+    .contact-pill{display:flex;align-items:center;gap:9px;padding:12px 16px;background:#fff;border:1px solid #f1dce8;border-radius:999px;font-size:13px;font-weight:800}
+    .contact-pill svg{color:var(--pink)}
+    footer{background:#0c0b0e;color:#fff;padding:43px 0 22px}
+    .footer-main{display:grid;grid-template-columns:1.3fr .8fr 1fr;gap:45px;padding-bottom:30px}
+    .footer-brand .brand-sub{color:#d7cbd2}
+    .footer-brand p{color:#b8aeb6;font-size:13px;max-width:330px;margin:16px 0}
+    .footer-title{font-size:13px;text-transform:uppercase;letter-spacing:1.5px;color:#ff83bd;margin:6px 0 16px}
+    .footer-links{display:grid;gap:10px;color:#ded7dc;font-size:13px}
+    .footer-links a:hover{color:#ff83bd}
+    .footer-contact{display:grid;gap:12px;font-size:13px;color:#ded7dc}
+    .footer-contact a{display:flex;gap:10px;align-items:center}
+    .footer-contact svg{color:#ff5cae;flex:none}
+    .copyright{border-top:1px solid #342c33;padding-top:19px;display:flex;justify-content:space-between;gap:15px;color:#938891;font-size:11px}
+    .copyright strong{color:#ff83bd}
+    .whatsapp-float{position:fixed;z-index:40;right:20px;bottom:20px;width:62px;height:62px;border-radius:50%;background:#20c66b;color:#fff;display:grid;place-items:center;box-shadow:0 12px 32px #0b7e414d;border:3px solid #fff;transition:transform .2s}
+    .whatsapp-float:hover{transform:scale(1.07)}
+    .whatsapp-float svg{width:30px;height:30px}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:980px){.nav-links{gap:16px}.brand{min-width:205px}.brand-name{font-size:37px}.hero-grid{gap:20px}.hero-visual{min-height:420px}.service-grid{grid-template-columns:repeat(2,1fr)}.booking-grid{gap:28px}}
+    @media(max-width:760px){
+      html{scroll-padding-top:76px}.container{width:min(100% - 30px,560px)}
+      .topbar-inner{justify-content:center;min-height:38px}.toplinks{justify-content:center;gap:12px}.toplink{font-size:11px}.toplink.email-top{display:none}.top-note{display:none}
+      .nav-wrap{height:73px}.brand{min-width:0;gap:7px}.brand-mark{width:43px;height:43px}.brand-name{font-size:34px}.brand-sub{font-size:8px;letter-spacing:1px;margin-top:5px}
+      .menu-toggle{display:flex}.nav-cta{display:none}
+      .nav-links{display:none;position:absolute;left:0;right:0;top:73px;background:#fff;padding:18px 22px 24px;border-bottom:1px solid var(--line);box-shadow:0 20px 30px #190d1714;flex-direction:column;align-items:stretch;gap:0}
+      .nav-links.open{display:flex}.nav-links a{padding:13px 4px;border-bottom:1px solid #f3edf1}.nav-links a:last-child{border:0}
+      .hero{padding:34px 0 38px}.hero-grid{grid-template-columns:1fr;gap:25px}.hero-copy{font-size:16px}.hero-visual{min-height:370px;margin:0 5px}.hero-photo,.photo-wash{inset:0;width:100%;border-radius:28px}.round-stamp{width:90px;height:90px;border-width:6px;right:-8px;top:15px;font-size:10px}.round-stamp strong{font-size:18px}.float-card{left:10px;bottom:14px}
+      .hero-actions .btn{flex:1;padding:13px 15px;font-size:13px}.hero-checks{gap:10px 16px;margin:20px 0 24px}
+      .section{padding:60px 0}.section-head{margin-bottom:27px}.section-head p{font-size:14px}
+      .service-grid{gap:12px}.service-image{height:125px}.service-body{padding:16px 13px 17px}.service-body h3{font-size:16px}.service-body p{font-size:12px;min-height:56px}
+      .benefits{grid-template-columns:1fr;gap:12px}.benefit{display:grid;grid-template-columns:50px 1fr;column-gap:14px;padding:18px}.benefit-icon{grid-row:span 2;margin:0}.benefit h3{align-self:end;font-size:16px}.benefit p{font-size:13px}
+      .booking-grid{grid-template-columns:1fr;gap:26px}.booking-card{padding:22px 17px;border-radius:22px}.form-top h3{font-size:19px}.form-top span{font-size:9px}.form-grid{gap:12px}
+      .contact-inner{display:block}.contact-inner h2{font-size:23px}.contact-options{margin-top:18px;display:grid;grid-template-columns:1fr}.contact-pill{border-radius:14px}
+      .footer-main{grid-template-columns:1fr 1fr;gap:28px 18px}.footer-brand{grid-column:1/-1}.copyright{flex-direction:column;gap:6px}.whatsapp-float{width:56px;height:56px;right:14px;bottom:14px}
+    }
+    @media(max-width:390px){.container{width:calc(100% - 24px)}h1{font-size:40px}.service-grid{grid-template-columns:1fr}.service-image{height:160px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero-actions{flex-direction:column}.hero-visual{min-height:320px}.brand-name{font-size:30px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="toplinks">
+        <a class="toplink" href="tel:+17868639770" aria-label="Llamar al 786 863 9770"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.9L7.1 10a16 16 0 0 0 6 6l1.6-1.9a2 2 0 0 1 1.9-.6l2.8.5a2 2 0 0 1 1.7 1.9Z"/></svg>+786-863-9770</a>
+        <a class="toplink" href="tel:+17869315001" aria-label="Llamar al 786 931 5001"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.9L7.1 10a16 16 0 0 0 6 6l1.6-1.9a2 2 0 0 1 1.9-.6l2.8.5a2 2 0 0 1 1.7 1.9Z"/></svg>+786-931-5001</a>
+        <a class="toplink email-top" href="mailto:Kblandon827@gmail.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Kblandon827@gmail.com</a>
+      </div>
+      <span class="top-note">Tu espacio limpio, tu tranquilidad primero.</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#inicio" class="brand" aria-label="Elisa's Cleaning, inicio">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M5 29 32 7l27 22" fill="none" stroke="#f20a87" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 28v27h36V28" fill="none" stroke="#111014" stroke-width="3.5" stroke-linejoin="round"/><path d="M25 55V39h14v16" fill="#f20a87"/><path d="M22 30h7v7h-7zm13 0h7v7h-7z" fill="#111014"/><path d="M47 10c5 0 8 4 8 8 0 5-4 8-8 8-3 0-5-2-6-4" fill="none" stroke="#f20a87" stroke-width="3" stroke-linecap="round"/></svg>
+        <span class="brand-copy"><span class="brand-name">Elisa's Cleaning</span><span class="brand-sub">Residential &amp; Commercial</span></span>
+      </a>
+      <nav class="nav-links" id="mainNav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#nosotros">Nosotros</a><a href="#reservas">Reservaciones</a><a href="#contacto">Contacto</a>
+      </nav>
+      <a class="nav-cta" href="#reservas">Solicita tu servicio <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Residential &amp; Commercial</span>
+          <h1>Un espacio limpio.<br><em>Una vida mejor.</em></h1>
+          <p class="hero-copy">Limpieza profesional para hogares y negocios. Nos encargamos de los detalles para que disfrutes de espacios frescos, cuidados y listos para vivirlos.</p>
+          <div class="hero-checks">
+            <span class="check"><span class="check-icon">✓</span> Casas y apartamentos</span>
+            <span class="check"><span class="check-icon">✓</span> Condominios</span>
+            <span class="check"><span class="check-icon">✓</span> Oficinas</span>
+            <span class="check"><span class="check-icon">✓</span> Horarios flexibles</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn" href="#reservas"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 9h18"/></svg> Reserva por WhatsApp</a>
+            <a class="btn btn-outline" href="#servicios">Conoce los servicios <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="hero-note">Atención residencial y comercial · Solicita una cotización personalizada.</p>
+        </div>
+        <div class="hero-visual">
+          <img class="hero-photo" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1100&q=85" alt="Profesional realizando labores de limpieza" fetchpriority="high">
+          <div class="photo-wash"></div>
+          <div class="round-stamp">CUIDAMOS<strong>✓</strong>TU ESPACIO</div>
+          <div class="float-card"><span class="float-icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.4l6.1-.9L12 3Z"/></svg></span><span><b>Tu hogar en buenas manos</b><small>Servicio atento y profesional</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Nuestros servicios</span><h2>El cuidado que cada <em>espacio merece</em></h2><p>Soluciones de limpieza para distintos espacios, con la atención que necesitas.</p></div>
+        <div class="service-grid">
+          <article class="service-card"><img class="service-image" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80" alt="Sala de una casa limpia y luminosa" loading="lazy"><div class="service-body"><span class="service-symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10Z"/><path d="M9 21v-7h6v7"/></svg></span><h3>Casas</h3><p>Un hogar ordenado, fresco y agradable para disfrutar cada día.</p><a class="text-link" href="#reservas" data-service="Limpieza de casa">Solicitar servicio <span>→</span></a></div></article>
+          <article class="service-card"><img class="service-image" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=700&q=80" alt="Interior moderno de apartamento" loading="lazy"><div class="service-body"><span class="service-symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="1"/><path d="M9 6h2m2 0h2M9 10h2m2 0h2M9 14h2m2 0h2M10 22v-4h4v4"/></svg></span><h3>Apartamentos</h3><p>Limpieza práctica y detallada para espacios de cualquier tamaño.</p><a class="text-link" href="#reservas" data-service="Limpieza de apartamento">Solicitar servicio <span>→</span></a></div></article>
+          <article class="service-card"><img class="service-image" src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=700&q=80" alt="Residencia moderna y cuidada" loading="lazy"><div class="service-body"><span class="service-symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 10h2m2 0h2M9 14h2m2 0h2M10 21v-4h4v4"/></svg></span><h3>Condominios</h3><p>Atención para mantener impecables tus espacios residenciales.</p><a class="text-link" href="#reservas" data-service="Limpieza de condominio">Solicitar servicio <span>→</span></a></div></article>
+          <article class="service-card"><img class="service-image" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=80" alt="Oficina moderna y ordenada" loading="lazy"><div class="service-body"><span class="service-symbol"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 21V7h8v14M7 10h2m6 0h2M7 14h2m6 0h2"/></svg></span><h3>Oficinas</h3><p>Ambientes de trabajo limpios, agradables y preparados para tu equipo.</p><a class="text-link" href="#reservas" data-service="Limpieza de oficina">Solicitar servicio <span>→</span></a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="nosotros">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Elisa's Cleaning</span><h2>Profesionalismo en cada <em>detalle</em></h2><p>Queremos que solicitar una limpieza sea sencillo. Cuéntanos qué espacio necesitas atender y coordinaremos contigo por WhatsApp.</p></div>
+        <div class="benefits">
+          <article class="benefit"><span class="benefit-icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3 8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></span><h3>Atención cuidadosa</h3><p>Coordinamos contigo los detalles de tu solicitud antes de confirmar el servicio.</p></article>
+          <article class="benefit"><span class="benefit-icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Frecuencias flexibles</h3><p>Elige limpieza semanal, quincenal, mensual o por una sola ocasión.</p></article>
+          <article class="benefit"><span class="benefit-icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2-5.1A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8 10c1 2 2 3 4 4"/></svg></span><h3>Comunicación directa</h3><p>Envía tu solicitud directamente al WhatsApp del negocio, sin crear una cuenta.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="reservas">
+      <div class="container booking-grid">
+        <div class="booking-copy">
+          <span class="eyebrow">Agenda tu limpieza</span>
+          <h2>Tu próximo espacio limpio <em>comienza aquí.</em></h2>
+          <p>Completa estos datos y se abrirá WhatsApp con tu solicitud lista para enviar. El equipo podrá conversar contigo para revisar disponibilidad y cotización.</p>
+          <div class="frequency-list">
+            <span class="frequency"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg> Semanal</span>
+            <span class="frequency"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg> Quincenal</span>
+            <span class="frequency"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg> Mensual</span>
+            <span class="frequency"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg> Una vez</span>
+          </div>
+          <p><strong>Reservaciones por WhatsApp</strong><br>+1 786 282 3541</p>
+        </div>
+        <div class="booking-card">
+          <div class="form-top"><h3>Solicita tu servicio</h3><span>RESPUESTA POR WHATSAPP</span></div>
+          <form id="bookingForm">
+            <div class="form-grid">
+              <div class="field"><label for="clientName">Nombre completo *</label><input id="clientName" name="name" autocomplete="name" placeholder="Tu nombre" required></div>
+              <div class="field"><label for="clientPhone">Tu teléfono *</label><input id="clientPhone" name="phone" type="tel" autocomplete="tel" placeholder="Tu número" required></div>
+              <div class="field"><label for="serviceType">Tipo de espacio *</label><select id="serviceType" name="service" required><option value="">Selecciona una opción</option><option>Casa</option><option>Apartamento</option><option>Condominio</option><option>Oficina</option></select></div>
+              <div class="field"><label for="frequency">Frecuencia *</label><select id="frequency" name="frequency" required><option value="">Selecciona una opción</option><option>Semanal</option><option>Quincenal</option><option>Mensual</option><option>Una vez</option></select></div>
+              <div class="field"><label for="preferredDate">Fecha preferida</label><input id="preferredDate" name="date" type="date"></div>
+              <div class="field"><label for="area">Ciudad o código postal</label><input id="area" name="area" autocomplete="postal-code" placeholder="¿Dónde necesitas el servicio?"></div>
+              <div class="field full"><label for="details">Detalles adicionales</label><textarea id="details" name="details" placeholder="Cuéntanos sobre el espacio o lo que necesitas..."></textarea></div>
+            </div>
+            <button class="btn form-submit" type="submit"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l5.9-1.5a11.8 11.8 0 0 0 5.6 1.4h.1A11.8 11.8 0 0 0 20.5 3.5ZM12 21.4a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21.4Zm5.4-7.3c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.9-.8-1.5-1.7-1.7-2-.2-.3 0-.4.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.6-.9-2.1-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.6s1.2 3 1.3 3.2c.2.2 2.3 3.5 5.5 4.8.8.3 1.4.5 1.9.6.8.3 1.5.2 2.1.1.7-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/></svg> Enviar solicitud por WhatsApp</button>
+            <p class="form-privacy">No se realiza ningún pago en esta página. La solicitud se envía para coordinar disponibilidad y cotización.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-strip" id="contacto">
+      <div class="container contact-inner">
+        <div><h2>¿Lista para disfrutar de un espacio impecable?</h2><p>Contáctanos y conversemos sobre lo que necesitas.</p></div>
+        <div class="contact-options">
+          <a class="contact-pill" href="https://wa.me/17862823541" target="_blank" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l5.9-1.5a11.8 11.8 0 0 0 5.6 1.4h.1A11.8 11.8 0 0 0 20.5 3.5ZM12 21.4a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21.4Z"/></svg> WhatsApp · Reservas</a>
+          <a class="contact-pill" href="mailto:Kblandon827@gmail.com"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg> Correo electrónico</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="#inicio" class="brand"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M5 29 32 7l27 22" fill="none" stroke="#f20a87" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 28v27h36V28" fill="none" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/><path d="M25 55V39h14v16" fill="#f20a87"/></svg><span class="brand-copy"><span class="brand-name">Elisa's Cleaning</span><span class="brand-sub">Residential &amp; Commercial</span></span></a>
+          <p>Limpieza profesional para hogares y negocios. Tu espacio, nuestra prioridad.</p>
+        </div>
+        <div><h3 class="footer-title">Explora</h3><div class="footer-links"><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#nosotros">Nosotros</a><a href="#reservas">Reservaciones</a></div></div>
+        <div><h3 class="footer-title">Contáctanos</h3><div class="footer-contact">
+          <a href="https://wa.me/17862823541" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l5.9-1.5a11.8 11.8 0 0 0 5.6 1.4h.1A11.8 11.8 0 0 0 20.5 3.5Z"/></svg> WhatsApp: +1 786 282 3541</a>
+          <a href="tel:+17868639770">+786-863-9770</a><a href="tel:+17869315001">+786-931-5001</a>
+          <a href="mailto:Kblandon827@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Kblandon827@gmail.com</a>
+        </div></div>
+      </div>
+      <div class="copyright"><span>© <span id="year"></span> <strong>Elisa's Cleaning</strong>. Todos los derechos reservados.</span><span>Residential &amp; Commercial · Limpieza profesional</span></div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/17862823541?text=Hola%2C%20me%20interesa%20solicitar%20un%20servicio%20de%20limpieza." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l5.9-1.5a11.8 11.8 0 0 0 5.6 1.4h.1A11.8 11.8 0 0 0 20.5 3.5ZM12 21.4a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21.4Zm5.4-7.3c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.9-.8-1.5-1.7-1.7-2-.2-.3 0-.4.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.6-.9-2.1-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.6s1.2 3 1.3 3.2c.2.2 2.3 3.5 5.5 4.8.8.3 1.4.5 1.9.6.8.3 1.5.2 2.1.1.7-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/></svg>
+  </a>
+
+  <script>
+    const whatsappNumber = "17862823541";
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.getElementById("mainNav");
+    menuToggle.addEventListener("click", function () {
+      const isOpen = mainNav.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "Cerrar menú" : "Abrir menú");
+    });
+    mainNav.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        mainNav.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+    document.querySelectorAll("[data-service]").forEach(function (link) {
+      link.addEventListener("click", function () {
+        const select = document.getElementById("serviceType");
+        const choice = link.getAttribute("data-service").replace("Limpieza de ", "");
+        const match = Array.from(select.options).find(function (option) {
+          return option.text.toLowerCase() === choice.toLowerCase();
+        });
+        if (match) select.value = match.value;
+      });
+    });
+    const dateInput = document.getElementById("preferredDate");
+    const today = new Date();
+    const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+    dateInput.min = localToday;
+    document.getElementById("bookingForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      const form = new FormData(event.currentTarget);
+      const lines = [
+        "Hola, Elisa's Cleaning. Quisiera solicitar información y disponibilidad para un servicio de limpieza.",
+        "",
+        "Nombre: " + form.get("name"),
+        "Teléfono: " + form.get("phone"),
+        "Tipo de espacio: " + form.get("service"),
+        "Frecuencia: " + form.get("frequency"),
+        "Fecha preferida: " + (form.get("date") || "Por coordinar"),
+        "Ciudad o código postal: " + (form.get("area") || "No indicado"),
+        "Detalles: " + (form.get("details") || "Sin detalles adicionales"),
+        "",
+        "Quedo pendiente de la cotización. ¡Gracias!"
+      ];
+      const url = "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(lines.join("\n"));
+      window.open(url, "_blank", "noopener,noreferrer");
+    });
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
